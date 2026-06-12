@@ -1,0 +1,31 @@
+text,label
+"I absolutely loved the movie and the acting was fantastic",positive
+"The food was delicious and the service was friendly",positive
+"This app is simple fast and very useful",positive
+"I am happy with the quality of this product",positive
+"The delivery was quick and everything arrived perfectly",positive
+"The customer support team solved my problem quickly",positive
+"I enjoyed the clean interface and smooth experience",positive
+"This is the best purchase I have made this month",positive
+"The book was inspiring and beautifully written",positive
+"I feel confident recommending this to my friends",positive
+"The movie was boring and far too long",negative
+"The product broke after one day and support ignored me",negative
+"I hated the service because it was slow and rude",negative
+"The app crashes constantly and wastes my time",negative
+"The delivery was late and the package was damaged",negative
+"This was a disappointing experience from start to finish",negative
+"The quality is poor and the price is too high",negative
+"I regret buying this because it does not work",negative
+"The room was dirty noisy and uncomfortable",negative
+"The update made everything worse",negative
+"The meeting starts at noon in the main office",neutral
+"The package arrived yesterday afternoon",neutral
+"The report contains five sections and two charts",neutral
+"The phone has a six inch display and a black case",neutral
+"I will check the document and reply tomorrow",neutral
+"The store opens at ten in the morning",neutral
+"The file was uploaded to the shared folder",neutral
+"The train leaves from platform four",neutral
+"The software version is listed in the settings page",neutral
+"The class includes lectures assignments and a final exam",neutral
